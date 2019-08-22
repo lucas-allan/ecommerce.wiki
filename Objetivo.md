@@ -1,0 +1,1 @@
+Facilitar a comunicação entre fornecedores e compradores, facilitando o processo de negociação, visando o melhor negocio para ambos.
