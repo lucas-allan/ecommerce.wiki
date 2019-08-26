@@ -1,0 +1,3 @@
+Nossa plataforma atuará facilitando a comunicação entre empresas e fornecedores, atuando no ramo de ...
+Apos pesquisas, percebemos que algumas empresas de menores portes, tem uma grande dificuldade em encontrar fornecedores que atendam suas necessidades por baixos preços. Com isso me mente, vamos desenvolver um local confiável onde essas possam encontrar esses fornecedores de maneira rápida e segura, além de termos uma ferramenta que pesquise os menores preços e quais são seus pontos fortes e fracos.
+//cadeia de valor
