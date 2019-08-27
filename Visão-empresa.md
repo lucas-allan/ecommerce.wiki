@@ -1,3 +1,5 @@
+
+***
 Nossa plataforma facilitará a comunicação entre empresas e fornecedores, atuando no ramo da construção civil.
 
 Apos pesquisas, percebemos que algumas empresas de menores portes, tem uma grande dificuldade em encontrar fornecedores que atendam suas necessidades por baixos preços. Com isso me mente, vamos desenvolver um local confiável onde essas possam encontrar esses fornecedores de maneira rápida e segura, além de termos uma ferramenta que pesquise os menores preços e quais são seus pontos fortes e fracos.
@@ -17,3 +19,4 @@ Um dos padrões utilizados, são o de, após uma fornecedora se cadastrar em nos
 
 Haverá duas maneiras de pagamentos, mensal, onde os interessados realizarão um único pagamento por mês, e terão acesso a uma quantia elevada de transições e, após estourar esse limite, deverá ser paga a taxa por cada negociação, e por ultimo, teremos uma taxa em cima do valor de cada transição. Os itens deverão ser enviados pelos próprios fornecedores.
  
+***
