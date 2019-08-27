@@ -4,12 +4,12 @@ Apos pesquisas, percebemos que algumas empresas de menores portes, tem uma grand
 
 Nosso sistema, terá as seguintes personas: 
   * **Fornecedor:** Tem como papel disponibilizar os materiais que estão disponíveis para fornecimento em larga escala, devendo listar tudo o que deseja fornecer.
-  **Empresa/receptor:** Irá procurar na lista de fornecedores o que mais supre suas necessidades e com isso, qual ele deseja contratar.
-  **Técnico:** Um funcionário da nossa empresa, irá de tempos em tempos nos locais onde ficam os fornecedores para investigarem se eles estão cumprindo nossas exigências de qualidade. Também investigará se esta tudo em dias com a empresa que deseja se inscrever em nosso sistema.
-  **Desenvolvedor:** Individuo de uma equipe responsável por ouvir o feedback dos consumidores e melhorar constantemente os serviços ofertados por nós, sempre pensando em ideias inovadoras que possa vir a melhorar nossos serviços.
-  **Manutentor:** Responsável pela manutenção dos equipamentos que são utilizados para manter os sistema em pleno funcionamento.
-  **Financeiro:** Deverá contabilizar todas os gastos produzidos pela empresa, com a finalidade de aplicar as melhores taxas para os usuários.
-  **Marketing:** Atuará divulgando a empresa, com a finalidade de conseguir aumentar o numero de usuários, assim melhorando ainda mais nossos serviços.
+  * **Empresa/receptor:** Irá procurar na lista de fornecedores o que mais supre suas necessidades e com isso, qual ele deseja contratar.
+  * **Técnico:** Um funcionário da nossa empresa, irá de tempos em tempos nos locais onde ficam os fornecedores para investigarem se eles estão cumprindo nossas exigências de qualidade. Também investigará se esta tudo em dias com a empresa que deseja se inscrever em nosso sistema.
+  * **Desenvolvedor:** Individuo de uma equipe responsável por ouvir o feedback dos consumidores e melhorar constantemente os serviços ofertados por nós, sempre pensando em ideias inovadoras que possa vir a melhorar nossos serviços.
+  * **Manutentor:** Responsável pela manutenção dos equipamentos que são utilizados para manter os sistema em pleno funcionamento.
+  * **Financeiro:** Deverá contabilizar todas os gastos produzidos pela empresa, com a finalidade de aplicar as melhores taxas para os usuários.
+  * **Marketing:** Atuará divulgando a empresa, com a finalidade de conseguir aumentar o numero de usuários, assim melhorando ainda mais nossos serviços.
 
        ##### incluir comunicação #####
 
