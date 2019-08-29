@@ -3,7 +3,7 @@ Já o consumo, fica por conta de empresas que tem dificuldade de conseguir um fo
 
 Processo | Entrada | Saída
 :------: | :------:|:------:
-Cadastro do fornecedor| Empresa interessada em vender preenche formulário | Após analise empresa é aprovada ou reprovada
+Inserção de dados do fornecedor| Empresa interessada em vender disponibiliza dados como: CNPJ | Após analise empresa é aprovada ou reprovada
 Cadastro da empresa| Empresa interessada em vender preenche formulário | Após analise empresa é aprovada ou reprovada
 Avaliação de cadastro| O técnico recebera as informações preenchidas| O técnico avaliara se as informações inseridas estão corretas e se a empresa esta com todos documentos em dias
 Liberação para venda de materiais|Sendo aprovado, o desenvolvedor adiciona os dados da empresa ao banco de dados| Fornecedor/empresa ficam livres para realizar transações
