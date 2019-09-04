@@ -5,6 +5,7 @@ teste|teste|teste|teste
 teste|teste|teste|teste
 teste|teste|teste|teste
 teste|teste|teste|teste
+-|-|-|-
 **Computação**|**Componentes**|**Componentes**|**Componentes**
 teste|teste|teste|teste
 teste|teste|teste|teste
