@@ -7,8 +7,7 @@ Nosso sistema, terá as seguintes personas:
   * **Loja de materiais de construção:** Tem como papel disponibilizar os materiais que estão disponíveis para fornecimento em larga escala, devendo listar tudo o que deseja fornecer.
   * **Empreiteiro:** Irá procurar na lista de fornecedores o que mais supre suas necessidades e com isso, qual ele deseja contratar.
   * **Jurídico:** Um funcionário da nossa empresa, irá de tempos em tempos nos locais onde ficam os fornecedores para investigarem se eles estão cumprindo nossas exigências de qualidade. Também investigará se esta tudo em dias com a empresa que deseja se inscrever em nosso sistema.
-  * **Desenvolvedor:** *Individuo responsável por melhorar constantemente os serviços ofertados pela solução, sempre pensando em ideias inovadoras que possa vir a melhorar nossos serviços.
-  * **Financeiro:** Deverá contabilizar todas os gastos produzidos pela empresa, com a finalidade de aplicar as melhores taxas para os usuários.
+  * **Financeiro:** Deverá contabilizar todas os gastos produzidos pela empresa, com a finalidade de aplicar as melhores taxas de comissão para os usuários da solução.
   * **Marketing:** Atuará na criação de estratégias que tornará a solução mais atraente para o público-alvo, de maneira inteligente atraindo consumidores.
   * **DQP:** *É responsável pela garantia de satisfação e qualidade dos serviços prestados aos clientes.
   * **Administração:** *Responsável pelos planos de negócio.
