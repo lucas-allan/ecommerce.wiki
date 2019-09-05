@@ -1,1 +1,1 @@
-Welcome to the ecommerce wiki!
+O objetivo da nossa solução é promover um canal de comunicação efetivo para fornecedores em comprdores de qualquer porte. A fim de obter o melhor negocio para ambos.
