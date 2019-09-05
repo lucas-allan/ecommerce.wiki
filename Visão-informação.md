@@ -9,4 +9,3 @@ Avaliação de cadastro| O técnico recebera as informações preenchidas atrav�
 Liberação para venda de materiais|Sendo aprovado pelo técnico, automaticamente a plataforma  adiciona os dados da empresa ao banco de dados| Fornecedor/empresa ficam livres para realizar transações
 Aprimorar sistema | O desenvolvedor recebe o feedback do SAC, e rapidamente se preocupa em corrigir os erros | Desenvolvedor realiza as melhorias necessárias
 Correção de erros de software|Erro na execução da aplicação é detectado|Desenvolvedor corrige erros
-Correção de erros de hardware|Máquina quebra e precisa de concerto|Manutentor realiza concerto 
