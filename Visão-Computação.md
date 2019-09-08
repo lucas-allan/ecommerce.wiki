@@ -9,4 +9,4 @@
 **Afiliação empreiteira**|A empreiteira entra com os dados, os mesmos são upados no banco de dados, já ficando disponíveis para avaliação|-|-
 **Liberação para vendas de materiais**|Software identifica quem está apto a realizar transações e realiza a liberação|-|-
 **Aplicação das taxas em transações**|Software realiza os cálculos necessários de acordo com os dados cadastrados e retorna o valor da taxa|-|-
-
+**Gerar lista de produtos vendidos**|-|-|Uma lista deve ser realizada para que os sócios e prováveis investidores fiquem por dentro do que acontece na empresa
