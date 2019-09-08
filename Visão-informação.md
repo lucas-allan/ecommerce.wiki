@@ -9,5 +9,4 @@ Avaliação de cadastro| O técnico recebera as informações preenchidas atrav�
 Liberação para venda de materiais|Sendo aprovado pelo jurídico, automaticamente a plataforma  adiciona os dados da empresa ao banco de dados| Fornecedor/empresa ficam livres para realizar transações
 Definição das taxas| No setor financeiro, é contabilizado todas nossas despesas, assim decidindo quais os valores de cobranças seriam ideias para nosso projeto|Temos a aplicação de melhores taxas, de modo que sejam cobrados valores justos, assim não nos dando prejuízos ou afastando usuários.
 Aplicação das taxas|As taxas são geradas em uma porcentagem que leva como base o valor da transação realizada| É entregue o valor da taxa para o usuário
-Aprimorar sistema | O desenvolvedor recebe o feedback do SAC, e rapidamente se preocupa em corrigir os erros | Desenvolvedor realiza as melhorias necessárias
-Correção de erros de software|Erro na execução da aplicação é detectado|Desenvolvedor corrige erros
+Gerar lista de produtos vendidos |Todas as vendas realizadas devem ir para uma tabela onde serão armazenadas|Uma tabela é gerada com um balanço de entradas e saídas, e balanço financeiro já contabilizados
